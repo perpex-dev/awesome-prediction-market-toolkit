@@ -168,7 +168,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 
 ## ⚡ Trading Terminals & Execution
 
-- **[Perpex](https://perpex.co/)**: Self-custodial Hyperliquid app for iOS, Android and web that trades HIP-4 outcome markets next to perps, spot and HIP-3 stock and commodity markets.
+- **[Perpex](https://perpex.co/)**: HIP-4 outcome markets on Hyperliquid. Browse markets, view outcome prices and place orders on web and Android. Perpex also supports perps, spot and HIP-3 markets.
   Orders go through an agent key that can trade but cannot withdraw. Perps carry leverage risk.
   - **Best for:** Hyperliquid traders who want HIP-4 outcome markets on mobile alongside their perp positions.
   - **Team:** not publicly listed.
